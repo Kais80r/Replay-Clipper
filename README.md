@@ -1,29 +1,36 @@
 # Replay Clipper
 
-[**Windows-Setup herunterladen**](https://github.com/Kais80r/Replay-Clipper/releases/latest/download/ReplayClipper-Setup-x64.exe) · [Alle Versionen](https://github.com/Kais80r/Replay-Clipper/releases)
+[**Download for Windows x64**](https://github.com/Kais80r/Replay-Clipper/releases/latest/download/ReplayClipper-Setup-x64.exe) · [Release notes](https://github.com/Kais80r/Replay-Clipper/releases)
 
-Mit Replay Clipper speicherst du per Tastenkürzel die letzten Sekunden von Bildschirm und Ton. Im Editor kannst du Spiel, Sprachchat und Mikrofon getrennt schneiden, stummschalten und als neue Datei exportieren.
+Press **Ctrl+Shift+F8** to save the last 60 seconds of your screen and audio. Open the clip in Replay Studio to trim the video and edit game audio, voice chat and your microphone on separate tracks.
 
 ## Installation
 
-1. Lade **ReplayClipper-Setup-x64.exe** über den Link oben herunter. Du brauchst ein 64-Bit-Windows mit .NET Framework 4.8. Für einzelne App-Tonspuren ist Windows ab Build 20348 erforderlich.
-2. Prüfe die drei vorausgewählten Optionen. Die App startet bei der Windows-Anmeldung, beginnt beim Öffnen mit der Aufnahme in den Puffer und bezieht das Mikrofon ein. Du kannst jede Option abwählen.
-3. Für Video und getrennte Tonspuren brauchst du **FFmpeg und FFprobe**. Fehlen sie, bietet das Setup die Installation über WinGet an. Warte, bis sie abgeschlossen ist, und klicke auf **Erneut prüfen**. Alternativ kannst du [FFmpeg für Windows](https://ffmpeg.org/download.html) selbst installieren und unter **Settings** die Datei `ffmpeg.exe` wählen. `ffprobe.exe` gehört in denselben Ordner.
+1. Download and run **ReplayClipper-Setup-x64.exe**. You only need the EXE. The app uses the JSON file for updates. The installer requires 64-bit Windows 10 version 1809 or later and .NET Framework 4.8. Separate app audio tracks require Windows build 20348 or later.
+2. Review the three options selected by default. Replay Clipper starts when you sign in to Windows, starts buffering screen and audio when it opens, and includes your microphone. You can turn off each option independently. Setup preserves existing profiles.
+3. For video and separate audio tracks, install **FFmpeg and FFprobe**. If the tools are missing, click **Install with WinGet**. Wait for the installation to finish, then click **Check again**. You can also [download FFmpeg for Windows](https://ffmpeg.org/download.html), put both tools in one folder and select `ffmpeg.exe` in **Settings**. Audio-only recording works without these tools.
 
-## Erster Clip
+The installer does not have a Windows code-signing certificate. You can compare the SHA-256 hash of your download with the one in the release notes.
 
-Der grüne Punkt am Symbol im Infobereich zeigt den laufenden Puffer an. Bei mehreren Bildschirmen wählst du zuerst den gewünschten Monitor in den Einstellungen. **Strg+Umschalt+F8** speichert bei neuen Profilen die letzten 60 Sekunden. Das aktuelle Kürzel steht in der Seitenleiste.
+## Your first replay
 
-- **Recordings** öffnet den Speicherordner mit den Unterordnern **Videos** und **Audio**.
-- **Strg+E** öffnet den ausgewählten Clip im Editor. **Strg+S** exportiert eine Kopie.
-- **Stop** hält die Aufnahme an. **Clear** verwirft den Puffer. Beim Schließen des Fensters läuft die App normalerweise im Hintergrund weiter. Zum Beenden im Infobereich mit der rechten Maustaste auf Replay Clipper klicken und **Exit** wählen.
+If you use multiple displays, choose the one to record in **Settings**. A green dot on the system tray icon means the buffer is running. The sidebar shows your current save shortcut.
 
-Die Aufnahmen bleiben lokal. Bitte kläre vor dem Aufnehmen und Teilen mit den Beteiligten, ob sie einverstanden sind.
+| Action | How to do it |
+| --- | --- |
+| Save a replay | Press **Ctrl+Shift+F8** on a new profile, or use **Save clip**. |
+| Find your files | Click **Recordings** to open the library folder. Video and audio files are stored in **Videos** and **Audio**. |
+| Play a clip | Double-click it in the library. |
+| Edit a clip | Select it and press **Ctrl+E**. Select a track to work with its waveform. |
+| Export your edits | Press **Ctrl+S** to save a new copy. Keep the original for its individual audio tracks. |
+| Pause recording | Choose **Stop** to keep the current buffer, or **Clear** to discard it. |
 
-## Updates und Deinstallation
+Closing the window normally leaves Replay Clipper running in the system tray. To quit, right-click its tray icon and choose **Exit**. Recordings stay on your computer. Ask people for permission before recording or sharing a conversation.
 
-Unter **Settings → App behavior** kannst du die Updateprüfung beim Start ausschalten oder selbst nach Updates suchen. Die App prüft die Signatur der Versionsdatei und die Prüfsumme des Installers. Du bestätigst die Installation. Speichere vorher deinen letzten Clip.
+## Updates and removal
 
-Für die Deinstallation beendest du Replay Clipper über **Exit** und entfernst es in den Windows-Einstellungen unter **Apps**. Gespeicherte Clips, Einstellungen und separat installierte Videowerkzeuge bleiben erhalten.
+Go to **Settings → App behavior → Check for updates** to check manually. You can also turn off automatic checks at launch. Replay Clipper verifies the signed release information and the installer checksum before you choose **Install and exit**. Save any replay you want to keep before updating.
 
-Dieses Repository enthält die Downloads und die signierte Versionsdatei. Für die Installation brauchst du nur die Setup-Datei.
+If you are using 1.0.0 and cannot connect to GitHub, exit Replay Clipper and run the [latest installer](https://github.com/Kais80r/Replay-Clipper/releases/latest/download/ReplayClipper-Setup-x64.exe) once.
+
+To uninstall, exit Replay Clipper and remove it under **Windows Settings → Apps**. Your clips, settings and separately installed FFmpeg tools are kept.
