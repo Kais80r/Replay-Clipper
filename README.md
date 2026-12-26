@@ -6,15 +6,15 @@ Press **Ctrl+Shift+F8** to save the last 60 seconds of your screen and audio. Op
 
 ## Installation
 
-1. Download and run **ReplayClipper-Setup-x64.exe**. You only need the EXE. The app uses the JSON file for updates. The installer requires 64-bit Windows 10 version 1809 or later and .NET Framework 4.8. Separate app audio tracks require Windows build 20348 or later.
+1. Download and run **ReplayClipper-Setup-x64.exe**. This one file includes Replay Clipper, FFmpeg and FFprobe. Setup works offline.
 2. Review the three options selected by default. Replay Clipper starts when you sign in to Windows, starts buffering screen and audio when it opens, and includes your microphone. You can turn off each option independently. Setup preserves existing profiles.
-3. For video and separate audio tracks, install **FFmpeg and FFprobe**. If the tools are missing, click **Install with WinGet**. Wait for the installation to finish, then click **Check again**. You can also [download FFmpeg for Windows](https://ffmpeg.org/download.html), put both tools in one folder and select `ffmpeg.exe` in **Settings**. Audio-only recording works without these tools.
+3. Open Replay Clipper. If you have more than one display, choose the one to record in **Settings**.
 
-The installer does not have a Windows code-signing certificate. You can compare the SHA-256 hash of your download with the one in the release notes.
+Requires 64-bit Windows 10 version 1809 or later and .NET Framework 4.8. Separate app audio tracks require Windows build 20348 or later. The installer does not have a Windows code-signing certificate. You can compare the SHA-256 hash of your download with the one in the release notes.
 
 ## Your first replay
 
-If you use multiple displays, choose the one to record in **Settings**. A green dot on the system tray icon means the buffer is running. The sidebar shows your current save shortcut.
+A green dot on the system tray icon means the buffer is running. The sidebar shows your current save shortcut.
 
 | Action | How to do it |
 | --- | --- |
@@ -33,4 +33,10 @@ Go to **Settings → App behavior → Check for updates** to check manually. You
 
 If you are using 1.0.0 and cannot connect to GitHub, exit Replay Clipper and run the [latest installer](https://github.com/Kais80r/Replay-Clipper/releases/latest/download/ReplayClipper-Setup-x64.exe) once.
 
-To uninstall, exit Replay Clipper and remove it under **Windows Settings → Apps**. Your clips, settings and separately installed FFmpeg tools are kept.
+To uninstall, exit Replay Clipper and remove it under **Windows Settings → Apps**. This removes the bundled media tools. Your clips, settings and any separate FFmpeg installation are kept.
+
+## Third-party software
+
+This download includes unmodified FFmpeg and FFprobe 9.1 for Windows x64 and their shared libraries under the GNU GPL v3. Source and build details are also available in the installation folder.
+
+[FFmpeg source](https://github.com/FFmpeg/FFmpeg/tree/97bfcd7fe358ea076d7a52b2dcd623df140bcfb6) · [Build scripts and dependencies](https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/a205323295fe2ab7b3b7c459c73cd5b025fdce48/scripts.d) · [License](https://github.com/FFmpeg/FFmpeg/blob/97bfcd7fe358ea076d7a52b2dcd623df140bcfb6/COPYING.GPLv3)
