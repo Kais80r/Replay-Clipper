@@ -29,7 +29,11 @@ Closing the window normally leaves Replay Clipper running in the system tray. To
 
 ## Updates and removal
 
-Go to **Settings → App behavior → Check for updates** to check manually. You can also turn off automatic checks at launch. Replay Clipper verifies the signed release information and the installer checksum before you choose **Install and exit**. Save any replay you want to keep before updating.
+Open **Settings → App behavior**. By default, Replay Clipper checks for updates at launch and lets you choose when to install them.
+
+Turn on **Automatic updates** in the installed app to download new versions in the background. Replay Clipper checks at launch and every six hours, then verifies the signed release information and the installer checksum. A ready update installs when you exit the app. If Windows shuts down first, it installs the next time you open Replay Clipper.
+
+Closing the window to the system tray keeps recording. To update right away, save your replay and choose **Exit** from the tray menu once the download is ready. Turning off **Automatic updates** cancels a pending installation. You can still select **Check for updates** to update manually.
 
 If you are using 1.0.0 and cannot connect to GitHub, exit Replay Clipper and run the [latest installer](https://github.com/Kais80r/Replay-Clipper/releases/latest/download/ReplayClipper-Setup-x64.exe) once.
 
