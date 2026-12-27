@@ -7,14 +7,14 @@ Press **Ctrl+Shift+F8** to save the last 60 seconds of your screen and audio. Op
 ## Installation
 
 1. Download and run **ReplayClipper-Setup-x64.exe**. This one file includes Replay Clipper, FFmpeg and FFprobe. Setup works offline.
-2. Review the three options selected by default. Replay Clipper starts when you sign in to Windows, starts buffering screen and audio when it opens, and includes your microphone. You can turn off each option independently. Setup preserves existing profiles.
+2. On a new installation, launch at sign-in, automatic buffering and microphone recording are selected by default. You can turn each option off. If you’re upgrading from 1.0.3 or earlier, leave the recording option checked to capture your screen, microphone and separate app tracks where supported. Clear it to keep your current recording mode.
 3. Open Replay Clipper. If you have more than one display, choose the one to record in **Settings**.
 
 Requires 64-bit Windows 10 version 1809 or later and .NET Framework 4.8. Separate app audio tracks require Windows build 20348 or later. The installer does not have a Windows code-signing certificate. You can compare the SHA-256 hash of your download with the one in the release notes.
 
 ## Your first replay
 
-A green dot on the system tray icon means the buffer is running. The sidebar shows your current save shortcut.
+A green dot on the system tray icon means the buffer is running. The sidebar shows your current save shortcut. With separate app tracks enabled, each app that produces sound during a replay gets its own track. Open the original clip with **Ctrl+E** to edit the tracks.
 
 | Action | How to do it |
 | --- | --- |
