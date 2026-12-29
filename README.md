@@ -22,6 +22,7 @@ A green dot on the system tray icon means the buffer is running. The sidebar sho
 | Find your files | Click **Recordings** to open the library folder. Video and audio files are stored in **Videos** and **Audio**. |
 | Play a clip | Double-click it in the library. |
 | Edit a clip | Select it and press **Ctrl+E**. Select a track to work with its waveform. |
+| Zoom into video | Scroll over the preview to zoom up to 8×. Drag to pan, or drag with the middle button in **Crop**. Press **Ctrl+0** to fit the frame. Choose **Use as crop** to keep the visible area in the export. |
 | Export your edits | Press **Ctrl+S** to save a new copy. Keep the original for its individual audio tracks. |
 | Pause recording | Choose **Stop** to keep the current buffer, or **Clear** to discard it. |
 
